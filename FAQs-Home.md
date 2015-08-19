@@ -14,6 +14,6 @@ If you would like to suggest a question for the FAQ wiki, the procedure (as it c
 
 4) Samantha will review your question and answer (and I might as well) to verify that it is accurate and complete. Once we deem this to be the case, you will be awarded five bonus points.
 
-Note that Samantha's decision is final, and that anyone making an unauthorized entry will be deleted (and possibly subject to a point deduction).
+Note that Samantha's decision is **FINAL**, and that anyone making an unauthorized entry **WILL** be deleted (and possibly subject to a point deduction).
 
-If you have any questions about this, please ask.
+If you have any questions about this, please ask either Dr. Brunner or Samantha.
