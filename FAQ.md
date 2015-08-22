@@ -1,4 +1,4 @@
-- Should I use Python 2 or Python 3?
+## Should I use Python 2 or Python 3?
 
 We will be using Python 3 in this course.
 
