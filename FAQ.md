@@ -6,6 +6,7 @@ When creating a new notebook on IPython/Jupyter server, make sure that you choos
 
 ![](https://github.com/UI-DataScience/info490-fa15/blob/master/images/python_2_or_3.png)
 
+# Pull Requests
 ### I found a typo in one of the lessons/notebooks/assignments. Can you fix it, please?
 ### You are wrong! `1 + 1` is `2` not `3` as you say in one of the lessons/notebooks/assignments. 
 ### One of the code cells in `XXXXX.ipynb` does not work/does not produce the same output. I know how to fix it. You can fix it by doing XXXXX.
