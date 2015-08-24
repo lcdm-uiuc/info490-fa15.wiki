@@ -17,3 +17,17 @@ If you would like to suggest a question for the FAQ wiki, the procedure (as it c
 Note that Samantha's decision is **FINAL**, and that anyone making an unauthorized entry **WILL** be deleted (and possibly subject to a point deduction).
 
 If you have any questions about this, please ask either Dr. Brunner or Samantha.
+
+
+# Please note!
+## Pull Requests
+
+If you find yourself asking questions like these: 
+
+**I found a typo in one of the lessons/notebooks/assignments. Can you fix it, please?**
+
+**You are wrong! `1 + 1` is `2` not `3` as you say in one of the lessons/notebooks/assignments.**
+
+**One of the code cells in `XXXXX.ipynb` does not work/does not produce the same output. I know how to fix it. You can fix it by doing XXXXX.**
+
+Please consider sending a pull request rather than contacting the instructional staff. If you don't know how to submit a pull request, we've written [a guide on how to do a pull request](https://github.com/UI-DataScience/info490-fa15/blob/master/CONTRIBUTING.md).
