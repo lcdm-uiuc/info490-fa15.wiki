@@ -2,9 +2,11 @@
 
 Hi Everyone,
 
-In an attempt to keep students from asking the same questions, and to provide an opportunity for bonus points, this FAQ wiki was added.  
+In an attempt to keep students from asking the same questions, and to provide an opportunity for bonus points, this FAQ wiki was added. **PLEASE NOTE: Before you submit an FAQ, _please_ scroll down to the Pull Request header to make sure that your question is not better served being a pull request.**
 
-If you would like to suggest a question for the FAQ wiki, the procedure (as it currently stands) to do this is as follows:
+An example of something worthy of an FAQ entry would be: A student makes a nice page showing the Windows installation of the docker-machine. 
+
+If you would like to suggest a question, or post a page for the FAQ wiki, the procedure (as it currently stands) to do this is as follows:
 
 1) Email Samantha (thrush2@illinois.edu) with the question you propose to answer. You should have some details on the answer, but it doesn't need to be final. Note that questions can (and in some cases will) be Operating System dependent (i.e., Mac or Windows).
 
