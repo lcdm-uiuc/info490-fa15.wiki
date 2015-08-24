@@ -8,15 +8,11 @@ An example of something worthy of an FAQ entry would be: A student makes a nice 
 
 If you would like to suggest a question, or post a page for the FAQ wiki, the procedure (as it currently stands) to do this is as follows:
 
-1) Email Samantha (thrush2@illinois.edu) with the question you propose to answer. You should have some details on the answer, but it doesn't need to be final. Note that questions can (and in some cases will) be Operating System dependent (i.e., Mac or Windows).
+1) Post your question and answer on a **NEW PAGE** on the Wiki, making sure that the title is descriptive so that other students may find your question and answer easily. Note that questions can (and in some cases will) be Operating System dependent (i.e., Mac or Windows).
 
-2) Samantha will review your proposed question and answer to determine if it looks like a good candidate for our FAQ.
+2) When you have finished, email Samantha (thrush2@illinois.edu) with the header of your new Wiki page.
 
-3) If she says yes, you will use the FAQ moodle tool to create a new entry for your question and answer. The Question should be placed in the concept field and the answer in the description text. You also should use keywords to make searching more accurate (e.g., Docker container, Windows, no network connection). When you have finished you should notify Samantha.
-
-4) Samantha will review your question and answer (and I might as well) to verify that it is accurate and complete. Once we deem this to be the case, you will be awarded five bonus points.
-
-Note that Samantha's decision is **FINAL**, and that anyone making an unauthorized entry **WILL** be deleted (and possibly subject to a point deduction).
+3) Samantha (and possibly Dr. Brunner) will review your FAQ page if it is accurate, complete, and unique enough to receive 5 bonus points.  If the post is inappropriate, or if the topic has already been covered before, we reserve the right to delete your Wiki page and no bonus points will be awarded.  If the post is inappropriate, you might also be subject to a point deduction.
 
 If you have any questions about this, please ask either Dr. Brunner or Samantha.
 
